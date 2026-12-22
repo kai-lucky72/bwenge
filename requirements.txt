@@ -83,4 +83,4 @@ opentelemetry-instrumentation-redis==0.42b0
 opentelemetry-instrumentation-psycopg2==0.42b0
 
 # Optional: For better performance
-orjson==3.9.10  # Faster JSON serialization
+orjson==3.13.0  # Faster JSON serialization
